@@ -1,22 +1,22 @@
 {
  "kind": "battle-scout-latest",
  "file": "battle-scout-data.json",
- "built": "2026-10-28T16:30:10.019Z",
+ "built": "2026-12-04T22:12:28.290Z",
  "regulation": {
-  "name": "Regulation Set M-C",
-  "short": "M-C",
-  "start": "2026-09-09T02:00:00Z",
-  "end": "2026-12-02T01:59:00Z",
+  "name": "Regulation Set M-D",
+  "short": "M-D",
+  "start": "2026-12-02T02:00:00Z",
+  "end": "2027-03-03T01:59:00Z",
   "source": "https://victoryroad.pro/champions-regulations/"
  },
- "format": "VGC 2026 Reg M-C",
- "month": "September 2026",
- "battles": 1631943,
- "pokemon": 277,
+ "format": "VGC 2026 Reg M-D",
+ "month": "October 2026",
+ "battles": 1649648,
+ "pokemon": 305,
  "model": "2026-10-28T16:00:32.880Z",
  "modelGames": 99690,
  "winModel": "2026-10-28T16:00:32.880Z",
  "bringModel": "2026-10-28T16:00:32.880Z",
- "legal": "2026-10-28",
+ "legal": "2026-12-04",
  "minApp": "1.4"
 }
