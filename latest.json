@@ -1,7 +1,7 @@
 {
  "kind": "battle-scout-latest",
  "file": "battle-scout-data.json",
- "built": "2026-12-10T03:58:45.439Z",
+ "built": "2026-12-19T05:23:44.044Z",
  "regulation": {
   "name": "Regulation Set M-D",
   "short": "M-D",
@@ -10,8 +10,8 @@
   "source": "https://victoryroad.pro/champions-regulations/"
  },
  "format": "VGC 2026 Reg M-D",
- "month": "October 2026",
- "battles": 1649648,
+ "month": "December 2026",
+ "battles": 13687,
  "pokemon": 305,
  "model": "2026-10-28T16:00:32.880Z",
  "modelGames": 99690,
